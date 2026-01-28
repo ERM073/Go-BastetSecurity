@@ -68,6 +68,6 @@ Bastet Security Turbo は、Go言語とFyneフレームワークで構築され�
 ---
 
 ## スクリーンショット 📸
-
-ここに実際のアプリのメイン画面やスキャン中の画像を貼り付けてください。
-![Main Screen](https://via.placeholder.com/800x450.png?text=Main+Dashboard+Image)
+![Main Screen](https://github.com/ERM073/Go-BastetSecurity/blob/main/08-01-28_22h50_08.png?raw=true)
+![Notify](https://github.com/ERM073/Go-BastetSecurity/blob/main/08-01-28_22h50_53.png?raw=true)
+![Settings](https://github.com/ERM073/Go-BastetSecurity/blob/main/08-01-28_22h49_58.png?raw=true)
